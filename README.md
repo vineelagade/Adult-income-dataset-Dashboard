@@ -7,7 +7,9 @@ Built interactive visualizations and insights directly in Excel
 Enables filtering and slicing to analyze patterns in income and demographics
 
 Dataset Overview:
-Attributes include: age, workclass, education, marital status, occupation, race, sex, hours per week, and income (target variable)
+Attributes include: age, workclass, fnlwgt, education, education-num,	marital-status,	occupation,	relationship,	race,	sex,	capital-gain,	capital-loss,	hours-per-week,	native-country,	income,	Family.
+
+
 
 File format: Excel (.xlsx)
 
